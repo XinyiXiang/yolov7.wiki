@@ -70,6 +70,7 @@ Solution `pip install (package_name)`
 - Based on Detectron2, a pytorch library
 
 ## Train and Validation Data Layout
+```
 Seals
 |-- train_imgs
 |-- val_imgs
@@ -80,3 +81,4 @@ Seals
 ------------| train_annotations.json
 -------|-- valid_annotations
 ------------| valid_annotations.json
+```
