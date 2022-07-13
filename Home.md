@@ -30,6 +30,9 @@ Causes: there is an updated version of numpy released but not supported by the v
 
 ## Additional Packages not in the Fork
 
-alfred-py/scipy
+torchvision
+opencv
+alfred-py
+scipy
 
-`pip install alfred-py`
+Solution `pip install (package_name)`
