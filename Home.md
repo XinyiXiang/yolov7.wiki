@@ -36,3 +36,12 @@ alfred-py
 scipy
 
 Solution `pip install (package_name)`
+
+## W & B Capabilities
+- Visualize model performance
+- Save record of experiments
+- Hyperparameter optimization
+- Data lineage
+- Model versioning
+- Model registry
+- Self-hosting
