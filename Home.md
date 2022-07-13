@@ -31,8 +31,14 @@ Causes: there is an updated version of numpy released but not supported by the v
 ## Additional Packages not in the Fork
 
 torchvision
+
+
 opencv
+
+
 alfred-py
+
+
 scipy
 
 Solution `pip install (package_name)`
