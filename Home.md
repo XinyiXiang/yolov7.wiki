@@ -27,3 +27,9 @@ Causes: there is an updated version of numpy released but not supported by the v
 
 
 `pip install -U numpy`
+
+## Additional Packages not in the Fork
+
+alfred-py/scipy
+
+`pip install alfred-py`
