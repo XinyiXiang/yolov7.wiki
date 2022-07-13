@@ -8,7 +8,7 @@ ERROR: No matching distribution found for cv2
 `pip install opencv-python`
 
 
-**No need to specify a distribution, opencv-python will install both opencv and cv2**
+> **No need to specify a distribution, opencv-python will install both opencv and cv2**
 
 ***
 
@@ -41,6 +41,18 @@ alfred-py
 
 scipy
 
+
+pyyaml==5.1
+
+
+protobuf==3.20 (downgraded from 4.21.2 to resolve conflicts)
+
+
+fvcore
+
+
+cython
+
 Solution `pip install (package_name)`
 
 ## W & B Capabilities
@@ -51,3 +63,20 @@ Solution `pip install (package_name)`
 - Model versioning
 - Model registry
 - Self-hosting
+
+## About YOLOv7
+
+- Only framework that supports YOLOv4 and instance segmentation
+- Based on Detectron2, a pytorch library
+
+## Train and Validation Data Layout
+Seals
+|-- train_imgs
+|-- val_imgs
+|-- annotations
+-------|
+-------|-- train_annotations
+------------|
+------------| train_annotations.json
+-------|-- valid_annotations
+------------| valid_annotations.json
