@@ -82,3 +82,8 @@ Seals
 -------|-- valid_annotations
 ------------| valid_annotations.json
 ```
+## pywintypes Related Error
+- https://github.com/KBNLresearch/iromlab/issues/100
+- https://stackoverflow.com/questions/25254285/pyinstaller-importerror-no-system-module-pywintypes-pywintypes27-dll
+- https://stackoverflow.com/questions/40981120/python-pip-cannot-find-pywin32-on-windows
+- https://stackoverflow.com/questions/58805040/pywin32-226-and-virtual-environments/58805300#58805300
